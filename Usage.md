@@ -1,5 +1,5 @@
 # Usage #
-Copy the compiled jar into your osmosis plugin directory. This can be easily located by reading the ["Osmosis: Detailed Usage" site](http://wiki.openstreetmap.org/wiki/Osmosis/Detailed_Usage#Plugin_Tasks).
+Copy the compiled jar into your osmosis plugin directory. This can be easily located by reading the ["Osmosis: Detailed Usage" page](http://wiki.openstreetmap.org/wiki/Osmosis/Detailed_Usage#Plugin_Tasks).
 
 Then use your common osmosis task commandline with the `--write-srtm <additional-commands>` between the in and output of osm files.
 
