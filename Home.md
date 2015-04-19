@@ -6,7 +6,7 @@ Modern routing algorithms for example can also take advantage of elevation data
 
 As the elevation is not added to OpenStreetMap data directly, there plugins are needed that make use of Nasa SRTM data to obtain the elevation information. This osmosis-srtm-plugin is intended to be used as a plugin for [Osmosis](http://wiki.openstreetmap.org/wiki/Osmosis) to process OSM-input files together with SRTM data in order to add a height tag to each node.
 
-The plugin works out-of-the-box but provides configurable settings to satisfy hopefully all requirements (See [Usage](Usage.md) or [Examples](Examples.md)).
+The plugin works out-of-the-box but provides configurable settings to satisfy hopefully all requirements (See [Usage](Usage) or [Examples](Examples)).
 
 ## Other formats ##
 As there a quite some different formats of elevation data available, it should be pointed out that this plugin currently only supports NASA SRTM data.
