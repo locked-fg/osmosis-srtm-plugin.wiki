@@ -17,4 +17,4 @@ Therefore it is not recommend to overwrite the default values for **srvBase** an
   * `repExisting` = Replace all existing height tags of nodes (**default**: true)
   * `tagName` = The tag name used for the elevation data. (**default**: height due to historical reasons. Yet, the [ele tag should be used](http://wiki.openstreetmap.org/wiki/Key:ele) according to Openstreetmap)
 
-Examples of use cases can be found at the [example wiki page](http://code.google.com/p/osmosis-srtm-plugin/wiki/Examples).
+Examples of use cases can be found at the [example wiki page](Examples).
