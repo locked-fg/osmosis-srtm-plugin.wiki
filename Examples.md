@@ -1,34 +1,34 @@
-# Examples #
+# Example
 Below are some examples on how to use the command line arguments. Example 4 shows the xml code of some nodes before and after the use of this plugin.
 
-## Example 1 ##
+## Example 1
 ```
 osmosis.bat --read-xml test.osm --write-srtm <additional commands> --write-xml test_with_srtm.osm
 ```
 
-## Result ##
-The SRTMPlugin uses the default values of all commands.
+Result:
+  * The SRTMPlugin uses the default values of all commands.
 
-## Example 2 ##
+## Example 2
 ```
 osmosis.bat --read-xml test.osm --write-srtm locDir=C:\Users\Test\Desktop\SRTM locOnly=true repExisting=false --write-xml test_with_srtm.osm
 ```
 
-## Result 2 ##
+Result:
   * `locDir=C:\Users\Test\Desktop\SRTM` local directory for all SRTM files
   * `locOnly=true` forces the plugin to work only with already existing SRTM files inside the **locDir** directory
   * `repExisting=false` does not allow the replacement of nodes already tagged with some kind of height information
 
-## Example 3 ##
+## Example 3
 ```
 osmosis.bat --read-xml test.osm --write-srtm srvBase=http://any.srtm.server.url.here srvSubDirs=America;Africa;Eurasia;Australia --write-xml test_with_srtm.osm
 ```
 
-## Result 3 ##
+Result:
   * `srvBase=http://any.srtm.server.url.here` as base URL for any available SRTM server
   * `srvSubDirs=America;Africa;Eurasia;Australia` forces the plugin to look only in the subdirectories of America, Africa, Eurasia and Australia for matching SRTM files while all other subdirectories are being ignored
 
-## Example 4 ##
+## Example 4
 Before:
 ```
 <node id="410720" version="7" timestamp="2009-07-12T16:13:22Z" uid="70800" user="Cellpaq" changeset="1808153" lat="47.7828962" lon="11.5540814">
