@@ -1,7 +1,4 @@
-# Example
-Below are some examples on how to use the command line arguments. Example 4 shows the xml code of some nodes before and after the use of this plugin.
-
-## Example 1
+**Example 1**
 ```
 osmosis.bat --read-xml test.osm --write-srtm <additional commands> --write-xml test_with_srtm.osm
 ```
